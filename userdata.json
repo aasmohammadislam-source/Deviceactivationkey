@@ -6,8 +6,20 @@
         "Allowoffline": false
     },
     {
+        "device_id": "52f5943f7ec",
+        "key": "0000",
+        "expirydate": "30-12-2026",
+        "Allowoffline": false
+    },
+    {
         "device_id": "52f5943f7ec5ad79",
-        "key": "786",
+        "key": "0786",
+        "expirydate": "30-12-2026",
+        "Allowoffline": false
+    },
+    {
+        "device_id": "52f5943f7e",
+        "key": "0000",
         "expirydate": "30-12-2026",
         "Allowoffline": false
     },
